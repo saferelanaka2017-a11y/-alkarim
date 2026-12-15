@@ -1,0 +1,6 @@
+{
+  "name": "alkarim",
+  "description": "تطبيق أذان ومواقيت صلاة عصري يضم اتجاه القبلة بالـ GPS والأذكار وأصوات المؤذنين بدون اتصال وبدون إعلانات وبخصوصية تامة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

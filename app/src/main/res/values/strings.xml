@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">alkarim</string>
+    <string name="notif_channel_adhan_name">تنبيهات الأذان والصلاة</string>
+    <string name="notif_channel_adhan_desc">تنبيهات دقيقة لمواقيت الصلاة وتشغيل الأذان</string>
+    <string name="notif_channel_playback_name">مشغل الأذان</string>
+    <string name="notif_channel_playback_desc">تشغيل صوت الأذان في الخلفية</string>
+    <string name="notif_channel_dhikr_name">مؤقت الذكر والصلاة على النبي</string>
+    <string name="notif_channel_dhikr_desc">تذكير دوري بالذكر مثل اللهم صلِّ على سيدنا محمد وأذكار الصباح والمساء</string>
+    <string name="notif_channel_updates_name">تحديثات التطبيق أونلاين</string>
+    <string name="notif_channel_updates_desc">تنبيه عند توفّر إصدار أحدث من تطبيق alkarim عبر الإنترنت</string>
+    <string name="stop_adhan">إيقاف الأذان</string>
+    <string name="stop_dhikr_voice">إيقاف الصوت</string>
+    <string name="widget_name">alkarim — الصلاة القادمة</string>
+    <string name="widget_description">يعرض وقت الصلاة القادمة والعد التنازلي المتبقي لها على الشاشة الرئيسية وشاشة القفل.</string>
+</resources>
